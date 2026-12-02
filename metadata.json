@@ -1,0 +1,10 @@
+{
+  "name": "Remix Vienna Baumkataster 3D ",
+  "description": "First-person 3D walkthrough of Vienna\u0027s parks exploring Baumkataster trees, edibility and toxicity, sports facilities, drinking fountains, and dog zone borders.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
